@@ -1,0 +1,11 @@
+# Bilgisayara özel sertifika, anahtar ve üretilmiş yer imleri asla depoya girmesin
+*.pem
+*.key
+*.crt
+*.p12
+bookmarklet.txt
+yer-imi.txt
+yer-imi-ekle.html
+qz-sertifika/
+__pycache__/
+Recete Yazdirma Ayarlari.html

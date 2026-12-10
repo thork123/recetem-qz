@@ -1,0 +1,2 @@
+# kurulum.cmd hem bash hem cmd tarafından okunur: satır sonları LF kalmalı
+* text=auto eol=lf
